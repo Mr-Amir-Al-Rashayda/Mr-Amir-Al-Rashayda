@@ -1,8 +1,17 @@
-<p align="center">
-  <img src="assets/amir-banner-feathered-crimson.png" alt="Amir Al-Rashayda — Backend · Systems · Research. Hebron / Birzeit / Málaga." width="100%">
-</p>
+![Amir Al-Rashayda](assets/profile-banner-dark.png#gh-dark-mode-only)
+![Amir Al-Rashayda](assets/profile-banner-light.png#gh-light-mode-only)
 
-## Sample Projects
+**Focus** · Backend, systems, and research\
+**Places** · Hebron, Birzeit, and Málaga
 
-- **[Hikayat AlQuds · حكاية القدس](https://github.com/Mr-Amir-Al-Rashayda/hikayat-alquds)** — Jerusalem Hackathon team prototype. An Arabic-first guide to Jerusalem’s historic neighborhoods with walking itineraries, stories grounded in reviewed sources, and a community memory archive.
-- **[LEGACY](https://github.com/Mr-Amir-Al-Rashayda/LEGACY)** — NASA Space Apps Challenge 2026 team project. A bilingual 3D game where players design and launch space missions, then explore them in English or Arabic.
+## Selected projects
+
+### [Hikayat AlQuds · حكاية القدس](https://github.com/Mr-Amir-Al-Rashayda/hikayat-alquds)
+
+An Arabic-first guide to Jerusalem’s historic neighborhoods, with walking itineraries, stories grounded in reviewed sources, and a community memory archive.\
+*Jerusalem Hackathon team prototype*
+
+### [LEGACY](https://github.com/Mr-Amir-Al-Rashayda/LEGACY)
+
+A bilingual 3D game where players design and launch space missions, then explore them in English or Arabic.\
+*NASA Space Apps Challenge 2026 team project*
