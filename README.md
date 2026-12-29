@@ -3,9 +3,15 @@
 
 **Final-year Computer Engineering student at Birzeit University**
 
-I build backend services, networked systems, and native apps. I completed 347 hours of backend engineering training at ASAL Technologies and taught Python to first-year engineering students at Gars Academy. My research projects use reproducible experiments in information theory and signal processing.
+I build backend services, networked systems, and native apps. My research projects use reproducible experiments in information theory and signal processing.
 
-[LinkedIn](https://www.linkedin.com/in/amir-al-rashayda-0750172a5)
+[LinkedIn](https://www.linkedin.com/in/amir-al-rashayda-0750172a5) · [Codeforces](https://codeforces.com/profile/amir.alrashyda) · [LeetCode](https://leetcode.com/u/AmirAlRashayda/) · [Facebook](https://www.facebook.com/ameer.alrashayda/) · [Instagram](https://www.instagram.com/amiralrashayda/)
+
+## Experience
+
+- **Data Specialist Intern, Aqlama AI** — Prepared Arabic datasets for AI training by cleaning Modern Standard Arabic audio, describing Levantine dialect recordings, and annotating Arabic calligraphy with script and historical metadata.
+- **Backend Engineering Intern, ASAL Technologies** — Completed 347 hours of practical training. Built an email retrieval project with FastAPI and Pydantic, designed relational schemas, wrote SQL queries, and ran local services with Docker Compose.
+- **Python Instructor, Gars Academy at Birzeit University** — Wrote Python labs and coached first-year engineering students in debugging, recursion, and object-oriented programming.
 
 ## Software projects
 
